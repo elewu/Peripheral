@@ -3,7 +3,6 @@ name: Temporary video 1x restore
 on:
   pull_request:
     branches: [master]
-  workflow_dispatch:
 
 jobs:
   restore-video:
